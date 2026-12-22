@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Build output (arduino-cli / IDE exports)
+build/
+*.hex
+*.elf
+*.bin
