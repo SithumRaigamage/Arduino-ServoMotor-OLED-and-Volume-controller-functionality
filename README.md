@@ -41,7 +41,8 @@ pot position as a percentage, and a progress bar.
 
 1. In the Arduino IDE, open **Sketch → Include Library → Manage Libraries…**
 2. Install **Adafruit SSD1306** and **Adafruit GFX Library**. `Servo` and `Wire` are built in.
-3. Open `servo_motor_and_oled_and_analog_volume_controller/servo_motor_and_oled_and_analog_volume_controller.ino`.
+3. Open `servo_motor_and_oled_and_analog_volume_controller.ino`. The Arduino IDE may offer to move it into a
+   folder with the same name. Accept, because the IDE needs that to open the sketch.
 4. Select your board and port, then upload.
 5. Turn the potentiometer. The servo follows and the OLED updates.
 
